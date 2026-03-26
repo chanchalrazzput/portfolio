@@ -75,6 +75,9 @@ header {
 .nav-links a:hover, .nav-links a.active { color: var(--text-primary); }
 .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--accent-gradient); transition: var(--transition); }
 .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+.nav-download-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1.2rem !important; background: var(--accent-gradient); color: white !important; border-radius: 999px; font-weight: 500; font-size: 0.9rem !important; transition: var(--transition); }
+.nav-download-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3); }
+.nav-download-btn::after { display: none !important; }
 .mobile-menu-btn { display: none; cursor: pointer; font-size: 1.5rem; color: var(--text-primary); }
 
 /* Layout Containers */
