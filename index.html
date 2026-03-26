@@ -1,13 +1,282 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio1</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanchal Kumar | Portfolio</title>`
+    <meta name="description" content="Portfolio of Chanchal Kumar, Software Engineer and Web Developer.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="glow-bg">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <header>
+        <nav class="glass-nav">
+            <a href="#home" class="logo">C<span class="gradient-text">K</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-container reveal">
+                <div class="profile-img-container">
+                    <img src="/profilephotochanchal.png" alt="Chanchal Kumar" class="profile-img">
+                </div>
+                <p class="hero-greeting">Hi there! I am</p>
+                <h1 class="hero-name">Chanchal <span class="gradient-text">Kumar</span></h1>
+                <h2 class="hero-role">Web Developer & Software Engineer</h2>
+                <p class="hero-description">An optimistic and team-oriented developer crafting interactive applications,
+                    dynamic interfaces, and scalable architectures.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-right"></i></a>
+                    <a href="mailto:razzput843118@gmail.com" class="btn secondary-btn"><i
+                            class="fas fa-paper-plane"></i> Contact Me</a>
+                    <a href="Chanchal_Kumar_CV.pdf" download="Chanchal_Kumar_CV.pdf" class="btn secondary-btn"><i
+                            class="fas fa-download"></i> Download CV</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/chanchal1" target="_blank" aria-label="LinkedIn"
+                        class="glass-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/chanchalrazzput" target="_blank" aria-label="GitHub"
+                        class="glass-icon"><i class="fab fa-github"></i></a>
+                    <a href="mailto:razzput843118@gmail.com" aria-label="Email" class="glass-icon"><i
+                            class="fas fa-envelope"></i></a>
+                    <a href="tel:+918757379461" aria-label="Phone" class="glass-icon"><i
+                            class="fas fa-phone-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about section">
+            <div class="container reveal">
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="glass-card full-card card-interactive">
+                    <div class="about-content">
+                        <p>I am an ambitious Software Engineering student at Lovely Professional University with a
+                            strong foundation in web development, backend engineering, and intuitive UX/UI design. A
+                            continuous learner by nature, I thrive in collaborative environments and am driven to build
+                            meaningful, performance-optimized functionality.</p>
+                        <div class="quick-facts-container">
+                            <ul class="quick-facts">
+                                <li><strong><i class="fas fa-user-graduate"></i> Degree:</strong> B.Tech CSE (Since Aug
+                                    '23)</li>
+                                <li><strong><i class="fas fa-map-marker-alt"></i> Location:</strong> Phagwara, Punjab
+                                </li>
+                            </ul>
+                            <ul class="quick-facts">
+                                <li><strong><i class="fas fa-users"></i> Persona:</strong> Team Player</li>
+                                <li><strong><i class="fas fa-lightbulb"></i> Mindset:</strong> Optimistic</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills section">
+            <div class="container reveal">
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-category card-interactive">
+                        <h3><i class="fas fa-code text-cyan"></i> Languages</h3>
+                        <div class="tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">C</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-category card-interactive">
+                        <h3><i class="fas fa-laptop-code text-violet"></i> Frameworks</h3>
+                        <div class="tags">
+                            <span class="tag">React.JS</span>
+                            <span class="tag">Node.JS</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-category card-interactive">
+                        <h3><i class="fas fa-users-cog text-cyan"></i> Core Strengths</h3>
+                        <div class="tags">
+                            <span class="tag">Optimistic</span>
+                            <span class="tag">Team Player</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE removed -->
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects section">
+            <div class="container reveal">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card card-interactive">
+                        <div class="project-header">
+                            <div class="project-icon gradient-bg"><i class="fas fa-robot"></i></div>
+                            <span class="project-date">Jan '25 – Mar '25</span>
+                        </div>
+                        <h3 class="project-title">AI Project Idea Evaluator</h3>
+                        <p class="project-desc">A platform designed to evaluate projects based on novelty, feasibility,
+                            scalability, and technical complexity using intelligent analysis.</p>
+                        <ul class="project-bullets">
+                            <li>Implemented NLP techniques to analyze user-submitted project descriptions and generate
+                                structured evaluation scores.</li>
+                            <li>Developed an interactive web interface for idea submission, results display, and
+                                improvement suggestions.</li>
+                            <li>Ensured a modular and scalable architecture suitable for academic, startup, and patent
+                                preparation use cases.</li>
+                        </ul>
+                        <div class="tech-stack highlight-stack mt-auto">
+                            <span>HTML</span><span>Tailwind
+                                CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="glass-card project-card card-interactive">
+                        <div class="project-header">
+                            <div class="project-icon gradient-bg"><i class="fas fa-university"></i></div>
+                            <span class="project-date">Jan '24 – Apr '24</span>
+                        </div>
+                        <h3 class="project-title">Uni-Portal Project</h3>
+                        <p class="project-desc">A comprehensive web-based Event Management System built to plan,
+                            organize, and manage universities seamlessly.</p>
+                        <ul class="project-bullets">
+                            <li>Designed logic to provide comprehensive user and admin dashboards for real-time
+                                tracking.</li>
+                            <li>Integrated automated notifications and confirmations for updates and registrations.</li>
+                            <li>Implemented modules for event creation, scheduling, participant registration, and venue
+                                management.</li>
+                        </ul>
+                        <div class="tech-stack highlight-stack mt-auto">
+                            <span>HTML</span><span>Tailwind CSS</span><span>JavaScript</span><span>PHP</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & CERTS -->
+        <section id="education" class="education section">
+            <div class="container reveal">
+                <h2 class="section-title">Education & <span class="gradient-text">Credentials</span></h2>
+
+                <div class="edu-grid">
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fas fa-graduation-cap text-cyan"></i> Academic Journey</h3>
+
+                        <div class="glass-card edu-card card-interactive">
+                            <div class="edu-years">Since Aug 2023</div>
+                            <h4 class="edu-degree">B.Tech – Computer Science & Engineering</h4>
+                            <p class="edu-institution">Lovely Professional University</p>
+                            <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Phagwara, Punjab</p>
+                        </div>
+
+                        <div class="glass-card edu-card card-interactive">
+                            <div class="edu-score">72%</div>
+                            <h4 class="edu-degree">Intermediate (12th)</h4>
+                            <p class="edu-institution">S.R.S.S High School</p>
+                            <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Muzaffarpur, Bihar</p>
+                        </div>
+
+                        <div class="glass-card edu-card card-interactive">
+                            <div class="edu-score">78%</div>
+                            <h4 class="edu-degree">Matriculation (10th)</h4>
+                            <p class="edu-institution">DR.M.L.DAS'S ACADEMY</p>
+                            <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Muzaffarpur, Bihar</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fas fa-award text-violet"></i> Certifications</h3>
+
+                        <div class="glass-card cert-card card-interactive">
+                            <div class="cert-icon gradient-text"><i class="fas fa-cloud"></i></div>
+                            <div class="cert-info">
+                                <h4>Cloud Computing</h4>
+                                <p>NPTEL Certification</p>
+                                <span class="cert-date">Jan 2025 - Apr 2025</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card cert-card card-interactive">
+                            <div class="cert-icon gradient-text"><i class="fas fa-brain"></i></div>
+                            <div class="cert-info">
+                                <h4>Generative AI & LLM</h4>
+                                <p>Infosys Springboard</p>
+                                <span class="cert-date">Aug 2025 - Sep 2025</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card cert-card card-interactive">
+                            <div class="cert-icon gradient-text"><i class="fas fa-network-wired"></i></div>
+                            <div class="cert-info">
+                                <h4>Networking, Hardware & Operating Systems</h4>
+                                <p>Coursera Certification</p>
+                                <span class="cert-date">Sep 2024 - Dec 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="footer-container">
+            <div class="footer-logo">C<span class="gradient-text">K</span></div>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/chanchal1" target="_blank" class="glass-icon"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/chanchalrazzput" target="_blank" class="glass-icon"><i
+                        class="fab fa-github"></i></a>
+                <a href="mailto:razzput843118@gmail.com" class="glass-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">© 2026 Chanchal Kumar. Crafted meticulously for optimal experience.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
 </html>
